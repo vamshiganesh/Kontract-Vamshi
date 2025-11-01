@@ -29,6 +29,15 @@ const mockAgreements: Agreement[] = [
 export default function AgreementsScreen() {
   const router = useRouter();
 
+  const Header = () => (
+    <View style={styles.agreementsHeader}>
+      <Text style={styles.agreementsTitle}>Agreements</Text>
+      <TouchableOpacity onPress={() => router.push('/profile')}>
+        <Ionicons name="person-circle-outline" size={28} color="#000" />
+      </TouchableOpacity>
+    </View>
+  );
+
   const renderAgreement = ({ item }: { item: Agreement }) => (
     <TouchableOpacity 
       style={styles.agreementCard}
@@ -49,6 +58,7 @@ export default function AgreementsScreen() {
 
   return (
     <View style={styles.container}>
+      <Header />
       <FlatList
         data={mockAgreements}
         renderItem={renderAgreement}
@@ -91,5 +101,19 @@ const styles = StyleSheet.create({
   date: {
     fontSize: 14,
     color: '#666',
+  },
+  agreementsHeader: {
+    width: '100%',
+    paddingHorizontal: 16,
+    paddingTop: 12,
+    paddingBottom: 6,
+    flexDirection: 'row',
+    justifyContent: 'space-between',
+    alignItems: 'center',
+  },
+  agreementsTitle: {
+    fontSize: 20,
+    fontWeight: '700',
+    color: '#000',
   },
 });

@@ -5,7 +5,7 @@ import SuperJSON from "superjson";
 
 export const trpc = createTRPCReact<AppRouter>();
 
-const getBaseUrl = () => "http://10.106.175.33:3000"; // your local IP
+const getBaseUrl = () => "http://10.106.175.73:3000"; // your local IP
 
 export const trpcClient = createTRPCClient<AppRouter>({
   links: [

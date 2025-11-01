@@ -33,7 +33,7 @@ export default function WelcomeScreen() {
               styles.signUpButton,
               pressed && styles.buttonPressed,
             ]}
-            onPress={() => router.push('/home')}
+            onPress={() => router.push('/sign_up')}
           >
             <Text style={styles.signUpButtonText}>Sign Up</Text>
           </Pressable>
@@ -43,9 +43,9 @@ export default function WelcomeScreen() {
               styles.loginButton,
               pressed && styles.buttonPressed,
             ]}
-            onPress={() => router.push('/home')}
+            onPress={() => router.push('/sign_in')}
           >
-            <Text style={styles.loginButtonText}>Login</Text>
+            <Text style={styles.loginButtonText}>Sign In</Text>
           </Pressable>
         </View>
       </View>

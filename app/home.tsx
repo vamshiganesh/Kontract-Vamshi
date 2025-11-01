@@ -1,5 +1,5 @@
 import { router } from 'expo-router';
-import { AlertCircle, Plus } from 'lucide-react-native';
+import { Plus, UserCircle2 } from 'lucide-react-native';
 import React from 'react';
 import {
   FlatList,
@@ -67,12 +67,12 @@ export default function HomeScreen() {
           <Text style={styles.headerTitle}>Active Agreements</Text>
           <Pressable
             style={({ pressed }) => [
-              styles.reportButton,
-              pressed && styles.reportButtonPressed,
+              styles.profileButton,
+              pressed && styles.profileButtonPressed,
             ]}
-            onPress={() => router.push('/report-issue')}
+            onPress={() => router.push('/profile')}
           >
-            <AlertCircle size={20} color={colors.error} strokeWidth={2.5} />
+            <UserCircle2 size={24} color={colors.dark} strokeWidth={2} />
           </Pressable>
         </View>
       </View>
@@ -111,7 +111,7 @@ const styles = StyleSheet.create({
     justifyContent: 'space-between',
     alignItems: 'center',
   },
-  reportButton: {
+  profileButton: {
     width: 40,
     height: 40,
     borderRadius: 20,
@@ -119,7 +119,7 @@ const styles = StyleSheet.create({
     justifyContent: 'center',
     alignItems: 'center',
   },
-  reportButtonPressed: {
+  profileButtonPressed: {
     opacity: 0.7,
   },
   headerTitle: {

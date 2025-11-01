@@ -24,6 +24,7 @@ function RootLayoutNav() {
       <Stack.Screen name="new-agreement" />
       <Stack.Screen name="upload-agreement" />
       <Stack.Screen name="contract-details" />
+        <Stack.Screen name="profile" />
       <Stack.Screen name="report-issue" />
     </Stack>
   );
